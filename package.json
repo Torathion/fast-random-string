@@ -1,0 +1,50 @@
+{
+  "name": "fast-random-string",
+  "version": "1.0.0",
+  "description": "Generate 100.000 characters in a millisecond using web technologies",
+  "types": "./index.d.ts",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "test": "vitest"
+  },
+  "keywords": [
+    "utility",
+    "library",
+    "tool-kit",
+    "tools",
+    "compression"
+  ],
+  "author": "Torathion",
+  "homepage": "https://github.com/Torathion/fast-random-string",
+  "type": "module",
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Torathion/fast-random-string.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Torathion/fast-random-string/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@vitest/coverage-v8": "^4.1.2",
+    "tsdown": "^0.21.7",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.2",
+    "vite": "^8.0.3",
+    "vitest": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=15.0.0"
+  }
+}

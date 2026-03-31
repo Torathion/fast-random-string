@@ -1,0 +1,7 @@
+*
+!dist/index.cjs
+!dist/index.mjs
+!package.json
+!README.md
+!LICENSE.md
+!index.d.ts

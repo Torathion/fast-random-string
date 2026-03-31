@@ -1,0 +1,6 @@
+{
+    "format": "group",
+    "root": ".",
+    "upgrade": true,
+    "reject": ["typescript"]
+}
